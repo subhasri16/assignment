@@ -1,0 +1,7 @@
+   <div class="card">
+      <a [routerLink]="['/movie', movie.imdbID]">
+        <img [src]="movie.Poster !== 'N/A' ? movie.Poster : 'assets/no-poster.png'">
+      </a>
+      <h4>{{ movie.Title }}</h4>
+      <p>{{ movie.Year }}</p>
+    </div>

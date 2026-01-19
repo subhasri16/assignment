@@ -1,0 +1,23 @@
+<p>home works!</p>
+
+
+<input type="text" [(ngModel)]="username" />
+
+<table>
+    <thead>
+        <th>s.no</th>
+        <th>Name</th>
+        <th>email</th>
+        <th>phone</th>
+    </thead>
+    <tbody *ngFor="let userdata of User; let i = index ;">
+        <tr>
+         <td>{{i + 1}}</td>
+         <td>{{userdata.name}} </td>
+         <td>{{userdata.email}}</td>
+         <td>{{userdata.phone}}</td>
+        </tr>
+    </tbody>
+</table>
+
+<!-- {{User | json}} -->

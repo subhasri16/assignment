@@ -1,0 +1,8 @@
+ <div *ngIf="movie">
+      <img [src]="movie.Poster">
+      <h2>{{ movie.Title }}</h2>
+      <p>{{ movie.Plot }}</p>
+       <button class="fav-btn" (click)="toggleFavorite()">
+    {{ fav.isFavorite(movie.imdbID) ? '💔 Remove Favorite' : '❤️ Add Favorite' }}
+  </button>
+    </div>

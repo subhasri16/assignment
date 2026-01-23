@@ -3,6 +3,7 @@ import {ApiService } from  '../core/service/api.service'
 
 @Component({
   selector: 'app-home',
+
   templateUrl: './home.component.html',
   styleUrls: ['./home.component.css']
 })
@@ -15,7 +16,7 @@ export class HomeComponent implements OnInit {
   ngOnInit() {
     this.GetUnserDetails()
   }
-
+active :Boolean = false;
   User: any[] = []
 
   GetUnserDetails() {

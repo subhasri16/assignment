@@ -15,4 +15,12 @@ GetUser() : Observable <any> {
   return this.http.get(`${this.baseUrl}/Users`)
 }
 
+
+GetById(userID : any) : Observable <any> {
+  return this.http.get(`${this.baseUrl}/Users/${userID}`)
+}
+
+
+
+
 }
